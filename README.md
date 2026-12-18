@@ -21,13 +21,13 @@ Here are the login credentials for accessing the bank functionality. All the dat
 - **JavaScript**
 
 # To test this application please use this fake Users data:
-User1 - login: js, PIN: 1111.
+User1 - login: js, PIN: 1111
 
-User2 - login: jd, PIN: 2222.
+User2 - login: jd, PIN: 2222
 
-User3 - login: stw, PIN: 3333.
+User3 - login: stw, PIN: 3333
 
-User4 - login: ss, PIN: 4444.
+User4 - login: ss, PIN: 4444
 
 # Screenshots
 
